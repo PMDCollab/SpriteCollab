@@ -1,1 +1,2 @@
 2023-04-20 14:49:55.758882	CHUNSOFT	CUR	Unspecified	Normal,Sad,Happy,Pain,Surprised,Angry
+2026-11-29 01:52:55.431842	<@!1519393734008115314>	CUR	CC_BY-NC_4	Surprised,Teary-Eyed
