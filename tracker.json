@@ -40502,7 +40502,7 @@
               "Worried": false,
               "Stunned": false
             },
-            "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1351939283065241771/portrait-0094-0003-0001.png?ex=67dc3312&is=67dae192&hm=1dda81e429dfc1697c04b4e23d027e4f9c9f788943149a40bd51194a179c58dc&",
+            "portrait_link": "",
             "portrait_modified": "2024-12-02 02:15:45.817668",
             "portrait_pending": {},
             "portrait_recolor_link": "",
@@ -40575,14 +40575,11 @@
         "modreward": true,
         "name": "Cutscene",
         "portrait_bounty": {},
-        "portrait_complete": 2,
+        "portrait_complete": 1,
         "portrait_credit": {
           "primary": "CHUNSOFT",
-          "secondary": [
-            "<@!772726854188400641>",
-            "<@!544245909639397378>"
-          ],
-          "total": 3
+          "secondary": [],
+          "total": 1
         },
         "portrait_files": {
           "Angry": true,
@@ -40606,8 +40603,8 @@
           "Worried": false,
           "Stunned": false
         },
-        "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1576417268634624020/portrait-0094-0003.png?ex=6b0cd87d&is=6b0b86fd&hm=953d83925ac75193d5553ccdab9edecc7a583dee4fc5f36e3a841b9cf88be705&",
-        "portrait_modified": "2024-12-02 02:15:45.817668",
+        "portrait_link": "",
+        "portrait_modified": "2026-11-29 02:06:06.889468",
         "portrait_pending": {},
         "portrait_recolor_link": "",
         "portrait_required": true,
@@ -40664,7 +40661,7 @@
           "Tumble": false,
           "Wake": false
         },
-        "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1534757533539897467/sprite-0094-0003.zip?ex=6a7549d6&is=6a73f856&hm=e82c850b6f3354f930333267dc62aacee930e684225d225ecf9b7bd216f7e2af&",
+        "sprite_link": "",
         "sprite_modified": "2024-12-02 02:15:46.153666",
         "sprite_pending": {},
         "sprite_recolor_link": "",
@@ -40716,29 +40713,19 @@
         "modreward": true,
         "name": "Temp",
         "portrait_bounty": {},
-        "portrait_complete": 1,
+        "portrait_complete": 0,
         "portrait_credit": {
-          "primary": "CHUNSOFT",
+          "primary": "",
           "secondary": [],
-          "total": 1
+          "total": 0
         },
-        "portrait_files": {
-          "Sad": false,
-          "Pain": false,
-          "Normal": false,
-          "Teary-Eyed": false,
-          "Surprised": false,
-          "Angry": false,
-          "Happy": false
-        },
-        "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1576418954182664282/portrait-0094-0004.png?ex=6b0cda0f&is=6b0b888f&hm=6e43c48bc9dba90280583339a9aa24b604bfafc2450648ce24ff6eada67ac36e&",
-        "portrait_modified": "2026-11-29 02:06:06.889468",
+        "portrait_files": {},
+        "portrait_link": "",
+        "portrait_modified": "",
         "portrait_pending": {},
         "portrait_recolor_link": "",
-        "portrait_required": true,
-        "portrait_talk": {
-          "710190644152369162": 1576417422468980820
-        },
+        "portrait_required": false,
+        "portrait_talk": {},
         "sprite_bounty": {},
         "sprite_complete": 0,
         "sprite_credit": {
