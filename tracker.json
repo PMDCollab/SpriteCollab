@@ -25114,11 +25114,9 @@
             "portrait_bounty": {},
             "portrait_complete": 2,
             "portrait_credit": {
-              "primary": "<@!593113130213572610>",
-              "secondary": [
-                "<@!1519393734008115314>"
-              ],
-              "total": 2
+              "primary": "<@!1519393734008115314>",
+              "secondary": [],
+              "total": 1
             },
             "portrait_files": {
               "Normal": false,
@@ -25139,7 +25137,7 @@
               "Happy": false
             },
             "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1576416411251908789/portrait-0052-0002-0001.png?ex=6b0cd7b0&is=6b0b8630&hm=b357762b56709d5c8cb8ba197fc1d57ad3ea839209fb1807e7a9e09b09a11b8b&",
-            "portrait_modified": "2026-11-29 01:56:00.146894",
+            "portrait_modified": "2026-11-29 16:36:06.743084",
             "portrait_pending": {},
             "portrait_recolor_link": "",
             "portrait_required": true,
