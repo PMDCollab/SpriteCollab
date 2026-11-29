@@ -40683,10 +40683,10 @@
     "portrait_credit": {
       "primary": "CHUNSOFT",
       "secondary": [
-        "<@!1519393734008115314>",
-        "<@!772726854188400641>"
+        "<@!772726854188400641>",
+        "<@!544245909639397378>"
       ],
-      "total": 3
+      "total": 4
     },
     "portrait_files": {
       "Sad": false,
@@ -40710,8 +40710,8 @@
       "Worried": false,
       "Stunned": false
     },
-    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1576416383154135192/portrait-0094.png?ex=6b0cd7aa&is=6b0b862a&hm=ccfd22fff0f790c8c1e6af27f364d7edca526361967435743529d1e375cda9c8&",
-    "portrait_modified": "2026-11-29 01:55:53.943893",
+    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1576416704576225331/portrait-0094.png?ex=6b0cd7f6&is=6b0b8676&hm=8d914fcd44d088b779fd4a7f30e69dd01dd762c19173a06f65db6a4163bd48b9&",
+    "portrait_modified": "2026-11-29 01:57:10.497436",
     "portrait_pending": {},
     "portrait_recolor_link": "",
     "portrait_required": true,
