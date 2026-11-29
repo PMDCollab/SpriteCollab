@@ -2,3 +2,4 @@
 2026-11-29 01:52:55.431842	<@!1519393734008115314>	CUR	CC_BY-NC_4	Surprised,Teary-Eyed
 2026-11-29 01:55:53.940480	<@!772726854188400641>	CUR	CC_BY-NC_4	Joyous,Special1,Crying,Inspired,Sigh,Shouting,Surprised,Stunned,Teary-Eyed,Dizzy,Special2,Worried,Determined,Special0,Special3
 2026-11-29 01:57:10.495179	<@!544245909639397378>	CUR	CC_BY-NC_4	Joyous,Special1,Crying,Inspired,Sigh,Shouting,Stunned,Dizzy,Worried,Determined
+2026-11-29 02:02:12.193796	<@!1519393734008115314>	CUR	CC_BY-NC_4	Surprised,Teary-Eyed

@@ -40154,7 +40154,7 @@
           "0001": {
             "subgroups": {},
             "canon": true,
-            "modreward": true,
+            "modreward": false,
             "name": "Shiny",
             "portrait_bounty": {},
             "portrait_complete": 0,
@@ -40606,7 +40606,7 @@
           "Worried": false,
           "Stunned": false
         },
-        "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1575994620553207839/portrait-0094-0003.png?ex=6b0b4ede&is=6b09fd5e&hm=f4d8747f7cf80849cdc07510a279900ea3f0d61c8c121d1efc89ed356f6269b3&",
+        "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1576417268634624020/portrait-0094-0003.png?ex=6b0cd87d&is=6b0b86fd&hm=953d83925ac75193d5553ccdab9edecc7a583dee4fc5f36e3a841b9cf88be705&",
         "portrait_modified": "2024-12-02 02:15:45.817668",
         "portrait_pending": {},
         "portrait_recolor_link": "",
@@ -40673,10 +40673,85 @@
           "710190644152369162": 1099384175137669200
         },
         "past_work": []
+      },
+      "0004": {
+        "subgroups": {
+          "0001": {
+            "subgroups": {},
+            "canon": false,
+            "modreward": true,
+            "name": "Shiny",
+            "portrait_bounty": {},
+            "portrait_complete": 0,
+            "portrait_credit": {
+              "primary": "",
+              "secondary": [],
+              "total": 0
+            },
+            "portrait_files": {},
+            "portrait_link": "",
+            "portrait_modified": "",
+            "portrait_pending": {},
+            "portrait_recolor_link": "",
+            "portrait_required": true,
+            "portrait_talk": {},
+            "sprite_bounty": {},
+            "sprite_complete": 0,
+            "sprite_credit": {
+              "primary": "",
+              "secondary": [],
+              "total": 0
+            },
+            "sprite_files": {},
+            "sprite_link": "",
+            "sprite_modified": "",
+            "sprite_pending": {},
+            "sprite_recolor_link": "",
+            "sprite_required": true,
+            "sprite_talk": {},
+            "past_work": []
+          }
+        },
+        "canon": false,
+        "modreward": true,
+        "name": "Temp",
+        "portrait_bounty": {},
+        "portrait_complete": 0,
+        "portrait_credit": {
+          "primary": "",
+          "secondary": [],
+          "total": 0
+        },
+        "portrait_files": {},
+        "portrait_link": "",
+        "portrait_modified": "",
+        "portrait_pending": {
+          "1576417449534816306": 764610870357131265
+        },
+        "portrait_recolor_link": "",
+        "portrait_required": true,
+        "portrait_talk": {
+          "710190644152369162": 1576417422468980820
+        },
+        "sprite_bounty": {},
+        "sprite_complete": 0,
+        "sprite_credit": {
+          "primary": "",
+          "secondary": [],
+          "total": 0
+        },
+        "sprite_files": {},
+        "sprite_link": "",
+        "sprite_modified": "",
+        "sprite_pending": {},
+        "sprite_recolor_link": "",
+        "sprite_required": true,
+        "sprite_talk": {},
+        "past_work": []
       }
     },
     "canon": true,
-    "modreward": true,
+    "modreward": false,
     "name": "Gengar",
     "portrait_bounty": {},
     "portrait_complete": 2,
@@ -40710,8 +40785,8 @@
       "Worried": false,
       "Stunned": false
     },
-    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1576416704576225331/portrait-0094.png?ex=6b0cd7f6&is=6b0b8676&hm=8d914fcd44d088b779fd4a7f30e69dd01dd762c19173a06f65db6a4163bd48b9&",
-    "portrait_modified": "2026-11-29 01:57:10.497436",
+    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1576417969729314866/portrait-0094.png?ex=6b0cd924&is=6b0b87a4&hm=a8cfd4add5e2fb462f0468409a170af12c26d4b78fe840262d4f05ac283079a9&",
+    "portrait_modified": "2026-11-29 02:02:12.195721",
     "portrait_pending": {},
     "portrait_recolor_link": "",
     "portrait_required": true,
