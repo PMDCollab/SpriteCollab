@@ -40139,7 +40139,7 @@
           "0001": {
             "subgroups": {},
             "canon": true,
-            "modreward": false,
+            "modreward": true,
             "name": "Shiny",
             "portrait_bounty": {},
             "portrait_complete": 0,
@@ -40661,16 +40661,17 @@
       }
     },
     "canon": true,
-    "modreward": false,
+    "modreward": true,
     "name": "Gengar",
     "portrait_bounty": {},
-    "portrait_complete": 1,
+    "portrait_complete": 2,
     "portrait_credit": {
       "primary": "CHUNSOFT",
       "secondary": [
-        "<@!1519393734008115314>"
+        "<@!1519393734008115314>",
+        "<@!772726854188400641>"
       ],
-      "total": 2
+      "total": 3
     },
     "portrait_files": {
       "Sad": false,
@@ -40679,10 +40680,23 @@
       "Surprised": false,
       "Angry": false,
       "Happy": false,
-      "Teary-Eyed": false
+      "Teary-Eyed": false,
+      "Sigh": false,
+      "Joyous": false,
+      "Shouting": false,
+      "Determined": false,
+      "Special3": false,
+      "Special0": false,
+      "Crying": false,
+      "Dizzy": false,
+      "Special1": false,
+      "Special2": false,
+      "Inspired": false,
+      "Worried": false,
+      "Stunned": false
     },
-    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1576415634827382966/portrait-0094.png?ex=6b0cd6f7&is=6b0b8577&hm=221c22d6681a13bb7144393c8df8615eb4eeca135bdc1fb16e656537faebaae3&",
-    "portrait_modified": "2026-11-29 01:52:55.434057",
+    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1576416383154135192/portrait-0094.png?ex=6b0cd7aa&is=6b0b862a&hm=ccfd22fff0f790c8c1e6af27f364d7edca526361967435743529d1e375cda9c8&",
+    "portrait_modified": "2026-11-29 01:55:53.943893",
     "portrait_pending": {},
     "portrait_recolor_link": "",
     "portrait_required": true,
