@@ -160,7 +160,7 @@ CHUNSOFT	Contact:https://www.spike-chunsoft.com/
 		Gastly: Normal
 		Haunter: Angry,Dizzy,Joyous,Normal,Pain,Surprised
 		Gengar: Normal,Sad,Happy,Pain,Surprised,Angry
-		Gengar Cutscene: Angry,Happy,Normal,Pain,Sad,Surprised,Teary-Eyed
+		Gengar Cutscene: Normal,Sad,Happy,Pain,Surprised,Angry,Teary-Eyed
 		Onix: Normal
 		Drowzee: Happy,Normal,Sad
 		Hypno: Normal
@@ -2456,7 +2456,6 @@ baronessfaron	Discord:<@!544245909639397378>
 		Doduo Alternate Female: Normal
 		Seel: Angry,Crying,Determined,Dizzy,Happy,Inspired,Joyous,Normal,Pain,Sad,Shouting,Sigh,Stunned,Surprised,Teary-Eyed,Worried
 		Gengar: Joyous,Special1,Crying,Inspired,Sigh,Shouting,Stunned,Dizzy,Worried,Determined
-		Gengar Cutscene: Joyous,Special1,Crying,Inspired,Sigh,Shouting,Stunned,Dizzy,Worried,Determined
 		Gengar Cutscene Shiny: Joyous,Special1,Crying,Inspired,Sigh,Shouting,Stunned,Dizzy,Worried,Determined
 		Onix: Surprised
 		Onix Shiny: Surprised
@@ -9998,7 +9997,6 @@ PhillipsYoung	Discord:<@!772726854188400641>	Contact:https://twitter.com/PhilliY
 		Haunter Shiny: Angry,Crying,Determined,Dizzy,Happy,Inspired,Joyous,Normal,Pain,Sad,Shouting,Sigh,Special0,Special1,Special3,Stunned,Surprised,Teary-Eyed,Worried
 		Gengar: Joyous,Special1,Crying,Inspired,Sigh,Shouting,Surprised,Stunned,Teary-Eyed,Dizzy,Special2,Worried,Determined,Special0,Special3
 		Gengar Shiny: Normal,Sad,Happy,Pain,Surprised,Angry
-		Gengar Cutscene: Angry,Crying,Determined,Dizzy,Happy,Inspired,Joyous,Normal,Pain,Sad,Shouting,Sigh,Special0,Special1,Special2,Special3,Stunned,Surprised,Teary-Eyed,Worried
 		Gengar Cutscene Shiny: Angry,Crying,Determined,Dizzy,Happy,Inspired,Joyous,Normal,Pain,Sad,Shouting,Sigh,Special0,Special1,Special2,Special3,Stunned,Surprised,Teary-Eyed,Worried
 		Electrode: Angry,Crying,Determined,Dizzy,Happy,Inspired,Joyous,Normal,Pain,Sad,Shouting,Sigh,Special0,Special1,Special3,Stunned,Surprised,Teary-Eyed,Worried
 		Electrode Shiny: Angry,Crying,Determined,Dizzy,Happy,Inspired,Joyous,Pain,Sad,Shouting,Sigh,Special0,Special1,Special3,Stunned,Surprised,Teary-Eyed,Worried,Normal
