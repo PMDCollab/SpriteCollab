@@ -40169,9 +40169,11 @@
               "Angry": false,
               "Happy": false
             },
-            "portrait_link": "",
+            "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1577082401287311450/portrait-0094-0000-0001.png?ex=6b0f43f1&is=6b0df271&hm=8723cb36c3df9fee4c969474c4a29b9a49f9800bec0541b4a5b5eda9f2e3b653&",
             "portrait_modified": "2024-12-02 02:15:45.817668",
-            "portrait_pending": {},
+            "portrait_pending": {
+              "1577082410305192028": 764610870357131265
+            },
             "portrait_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1576415793808412742/portrait_recolor-0094-0000-0001.png?ex=6b0cd71d&is=6b0b859d&hm=f868be38862d51122c199358b9e09026c663c367d22dec52cbbf45edbb90135c&",
             "portrait_required": true,
             "portrait_talk": {
@@ -40339,7 +40341,7 @@
         "portrait_files": {
           "Normal": false
         },
-        "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1505176419955769466/portrait-0094-0001.png?ex=6a09ac47&is=6a085ac7&hm=81ea4f49383f824b3ea76f440564b257c2866d5ce4026e9f5fe6c1fe57cf6831&",
+        "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1577082208609505470/portrait-0094-0001.png?ex=6b0f43c3&is=6b0df243&hm=d9d2c6d0d67c8c161e6c143e6dfcfdacb5303cc1ed5f85f44868829152a00c29&",
         "portrait_modified": "2023-12-18 22:05:50.581616",
         "portrait_pending": {},
         "portrait_recolor_link": "",
@@ -40705,7 +40707,7 @@
       "Worried": false,
       "Stunned": false
     },
-    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1576417969729314866/portrait-0094.png?ex=6b0cd924&is=6b0b87a4&hm=a8cfd4add5e2fb462f0468409a170af12c26d4b78fe840262d4f05ac283079a9&",
+    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1577082388284973228/portrait-0094.png?ex=6b0f43ee&is=6b0df26e&hm=a9219b776d266c8907fb681223d9278b3762be983a780b8e0a602a2e53c0c7ea&",
     "portrait_modified": "2026-11-29 02:02:12.195721",
     "portrait_pending": {},
     "portrait_recolor_link": "",
