@@ -40171,9 +40171,7 @@
             },
             "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1577082401287311450/portrait-0094-0000-0001.png?ex=6b0f43f1&is=6b0df271&hm=8723cb36c3df9fee4c969474c4a29b9a49f9800bec0541b4a5b5eda9f2e3b653&",
             "portrait_modified": "2024-12-02 02:15:45.817668",
-            "portrait_pending": {
-              "1577082410305192028": 764610870357131265
-            },
+            "portrait_pending": {},
             "portrait_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1576415793808412742/portrait_recolor-0094-0000-0001.png?ex=6b0cd71d&is=6b0b859d&hm=f868be38862d51122c199358b9e09026c663c367d22dec52cbbf45edbb90135c&",
             "portrait_required": true,
             "portrait_talk": {
@@ -40669,6 +40667,81 @@
         "sprite_talk": {
           "710190644152369162": 1099384175137669200
         },
+        "past_work": []
+      },
+      "0004": {
+        "subgroups": {
+          "0001": {
+            "subgroups": {},
+            "canon": false,
+            "modreward": true,
+            "name": "Shiny",
+            "portrait_bounty": {},
+            "portrait_complete": 0,
+            "portrait_credit": {
+              "primary": "",
+              "secondary": [],
+              "total": 0
+            },
+            "portrait_files": {},
+            "portrait_link": "",
+            "portrait_modified": "",
+            "portrait_pending": {},
+            "portrait_recolor_link": "",
+            "portrait_required": true,
+            "portrait_talk": {},
+            "sprite_bounty": {},
+            "sprite_complete": 0,
+            "sprite_credit": {
+              "primary": "",
+              "secondary": [],
+              "total": 0
+            },
+            "sprite_files": {},
+            "sprite_link": "",
+            "sprite_modified": "",
+            "sprite_pending": {},
+            "sprite_recolor_link": "",
+            "sprite_required": true,
+            "sprite_talk": {},
+            "past_work": []
+          }
+        },
+        "canon": false,
+        "modreward": true,
+        "name": "Temp",
+        "portrait_bounty": {},
+        "portrait_complete": 0,
+        "portrait_credit": {
+          "primary": "",
+          "secondary": [],
+          "total": 0
+        },
+        "portrait_files": {},
+        "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1577087381780299786/portrait-0094-0004.png?ex=6b0f4894&is=6b0df714&hm=33198a65c68aaf0d0fd54cbec35a911e06a54cc42795431ab940197b97ca2055&",
+        "portrait_modified": "",
+        "portrait_pending": {
+          "1577089293678153978": 764610870357131265
+        },
+        "portrait_recolor_link": "",
+        "portrait_required": true,
+        "portrait_talk": {
+          "710190644152369162": 1577089289114615829
+        },
+        "sprite_bounty": {},
+        "sprite_complete": 0,
+        "sprite_credit": {
+          "primary": "",
+          "secondary": [],
+          "total": 0
+        },
+        "sprite_files": {},
+        "sprite_link": "",
+        "sprite_modified": "",
+        "sprite_pending": {},
+        "sprite_recolor_link": "",
+        "sprite_required": true,
+        "sprite_talk": {},
         "past_work": []
       }
     },
