@@ -1,1 +1,1 @@
-2023-04-20 16:28:09.561971	<@!772726854188400641>	CUR	PMDCollab_1	Normal,Sad,Happy,Pain,Surprised,Angry
+2026-12-05 08:52:42.995199	<@!1519393734008115314>	CUR	CC_BY-NC_4	Normal,Sad,Joyous,Special1,Happy,Crying,Inspired,Sigh,Pain,Shouting,Surprised,Stunned,Angry,Teary-Eyed,Dizzy,Special2,Worried,Determined,Special0,Special3
