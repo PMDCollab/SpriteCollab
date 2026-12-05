@@ -72415,12 +72415,16 @@
           "total": 0
         },
         "sprite_files": {},
-        "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1480071783527874663/sprite-0181-0001.zip?ex=69ae57c3&is=69ad0643&hm=0295e759c9a2f410f1b792f506641343d98bfaee0c83e88f6db5f3d6b0c1049e&",
+        "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1578607789100507276/sprite-0181-0001.zip?ex=6b14d092&is=6b137f12&hm=0d2e085899396a3258455e00d5150eda0678985f83ff43b54c8ccc94505277d5&",
         "sprite_modified": "",
-        "sprite_pending": {},
+        "sprite_pending": {
+          "1578608191871262811": 764610870357131265
+        },
         "sprite_recolor_link": "",
         "sprite_required": true,
-        "sprite_talk": {},
+        "sprite_talk": {
+          "710190644152369162": 1578608151542894704
+        },
         "past_work": []
       }
     },
