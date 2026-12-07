@@ -4068,9 +4068,11 @@
           "Pain": false,
           "Happy": false
         },
-        "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1577403056000077874/portrait-0006-0001.png?ex=6b106e93&is=6b0f1d13&hm=29323b79b25356ee76f5c4e4675310adb1ec4214d4f012f3419535204e434251&",
+        "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1579299205636292778/portrait-0006-0001.png?ex=6b175480&is=6b160300&hm=24e7c2904f2813b52c43638cc72f744f2f7fb1e531956ddf6c0fd491bfa57aad&",
         "portrait_modified": "2025-09-04 00:37:54.231249",
-        "portrait_pending": {},
+        "portrait_pending": {
+          "1579299213064536127": 764610870357131265
+        },
         "portrait_recolor_link": "",
         "portrait_required": true,
         "portrait_talk": {
