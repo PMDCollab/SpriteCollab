@@ -233545,7 +233545,7 @@
               "710190644152369162": 1163191165949050991
             },
             "sprite_bounty": {},
-            "sprite_complete": 0,
+            "sprite_complete": 1,
             "sprite_credit": {
               "primary": "<@!330751862590406656>",
               "secondary": [],
@@ -233564,12 +233564,10 @@
               "Double": false,
               "Rotate": false
             },
-            "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1275879377720311828/sprite-0657-0000-0001.zip?ex=66c77ec4&is=66c62d44&hm=fa7fb9bbba59e9565172ece1fd1768dc2c98909861a6f086d869e3efad3adbdd&",
-            "sprite_modified": "2024-08-21 18:09:08.170009",
-            "sprite_pending": {
-              "1579542972490457309": 764610870357131265
-            },
-            "sprite_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1579537664455999670/sprite_recolor-0657-0000-0001.png?ex=6b183295&is=6b16e115&hm=41084adab060ed8e7c766d3c58a9f44dd22c073757fa9186fc2a4b928d0efdac&",
+            "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1579592262646759446/sprite-0657-0000-0001.zip?ex=6b18656e&is=6b1713ee&hm=309b3e28031f58a96f2bc0ac98124b1e595d6a7c9f5cd258048a96cd7991411c&",
+            "sprite_modified": "2026-12-07 20:15:42.442403",
+            "sprite_pending": {},
+            "sprite_recolor_link": "",
             "sprite_required": true,
             "sprite_talk": {
               "710190644152369162": 1275675951069659186
