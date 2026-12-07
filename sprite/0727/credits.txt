@@ -5,3 +5,4 @@
 2024-06-08 04:19:41.108904	<@!1113856747564695633>	CUR	CC_BY-NC_4	Shoot,Ricochet
 2024-07-21 20:35:50.659684	<@!1113856747564695633>	CUR	CC_BY-NC_4	"
 2026-12-07 00:26:21.773937	<@!702275233125630042>	CUR	CC_BY-NC_4	EventSleep,Wake,Eat,Tumble,Pull,Pain,Float,DeepBreath,Nod,Sit,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
+2026-12-07 00:26:34.435172	<@!702275233125630042>	CUR	CC_BY-NC_4	EventSleep,Wake,Eat,Tumble,Pull,Pain,Float,DeepBreath,Nod,Sit,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
