@@ -80826,7 +80826,7 @@
       "Wake": false,
       "Nod": false
     },
-    "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1519705287622267000/sprite-0200.zip?ex=6a3e8757&is=6a3d35d7&hm=e0201d72a4c245843cfc3761099a4590445b60de09ec96e3cb79422c1d5162d5&",
+    "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1579697671042498684/sprite-0200.zip?ex=6b18c79a&is=6b17761a&hm=2706ad2fc1912566741e09efb39af0f56517e0e7b515862b1590ff8f6fed5b02&",
     "sprite_modified": "2023-03-13 02:49:40.064479",
     "sprite_pending": {},
     "sprite_recolor_link": "",
@@ -227504,9 +227504,11 @@
       "Charge": false,
       "Rotate": false
     },
-    "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1575896330067247325/sprite-0636.zip?ex=6b0af353&is=6b09a1d3&hm=061a9b3b0db4dfc5e9c8b47e2e643b1797be5513b2170758d7b8f453c0455c06&",
+    "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1579696340601143346/sprite-0636.zip?ex=6b18c65c&is=6b1774dc&hm=85ea7adc77dc01e3c9d587cafc566e19a63467846463c458ffb03cf1ae7e0dab&",
     "sprite_modified": "2023-08-22 05:12:33.180993",
-    "sprite_pending": {},
+    "sprite_pending": {
+      "1579697093461807104": 764610870357131265
+    },
     "sprite_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1349353424654958644/sprite_recolor-0636-0000-0001.png?ex=67d2cace&is=67d1794e&hm=a3ca3a9d4ea31007fc7724bbd52d1acac7f8155da44d89b4d7ccabfeac9633a6&",
     "sprite_required": true,
     "sprite_talk": {
@@ -302769,7 +302771,7 @@
       "Charge": false,
       "Rotate": false
     },
-    "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1275819519876530176/sprite-0887.zip?ex=66c74705&is=66c5f585&hm=04f0581523ebc45ac96f5df22f1ae78055661536d181f6cd6fc22d65dcb40860&",
+    "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1579697110440353862/sprite-0887.zip?ex=6b18c714&is=6b177594&hm=cf32be8c188fddc1e8b0672dc44587fd1ab1250f138a676814121300d474494f&",
     "sprite_modified": "2023-09-26 00:45:10.259216",
     "sprite_pending": {},
     "sprite_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1376678571078324344/sprite_recolor-0887-0000-0001.png?ex=68363354&is=6834e1d4&hm=d8d64d496be7e82e4bc700dda2473c564d29f5ff8dce731e881e0eade0fbeedb&",
