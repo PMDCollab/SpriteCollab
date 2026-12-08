@@ -21,7 +21,7 @@
       <FrameWidth>64</FrameWidth>
       <FrameHeight>64</FrameHeight>
       <RushFrame>1</RushFrame>
-      <HitFrame>2</HitFrame>
+      <HitFrame>6</HitFrame>
       <ReturnFrame>7</ReturnFrame>
       <Durations>
         <Duration>2</Duration>
