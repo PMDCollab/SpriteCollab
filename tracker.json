@@ -86763,7 +86763,9 @@
         },
         "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1562639159930257408/sprite-0207-0004.zip?ex=6adab8a0&is=6ad96720&hm=da83d2a8d8648ad272bbb20c31bf6e07416ac55c48ea7b79897cb1c47c6e2365&",
         "sprite_modified": "2026-10-22 01:30:07.938934",
-        "sprite_pending": {},
+        "sprite_pending": {
+          "1567034658326061096": 764610870357131265
+        },
         "sprite_recolor_link": "",
         "sprite_required": true,
         "sprite_talk": {
@@ -211550,8 +211552,8 @@
       "RearUp": false,
       "Cringe": false
     },
-    "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1579758546940076163/sprite-0566.zip?ex=6b19004c&is=6b17aecc&hm=7d4df35271c5dd8e920dd8be2c5c53854bd08175b9e63ec26e05c7b71c687e96&",
-    "sprite_modified": "2026-12-08 07:16:26.045007",
+    "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1579758597221515385/sprite-0566.zip?ex=6b190058&is=6b17aed8&hm=09ea91e6be63e82a5353958231eb2075d590e3234765330c2ea83c2374765dd1&",
+    "sprite_modified": "2026-12-08 07:16:39.889602",
     "sprite_pending": {},
     "sprite_recolor_link": "",
     "sprite_required": true,
