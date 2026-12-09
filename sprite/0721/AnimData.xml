@@ -19,9 +19,9 @@
       <Index>1</Index>
       <FrameWidth>64</FrameWidth>
       <FrameHeight>80</FrameHeight>
-      <RushFrame>6</RushFrame>
-      <HitFrame>8</HitFrame>
-      <ReturnFrame>10</ReturnFrame>
+      <RushFrame>4</RushFrame>
+      <HitFrame>5</HitFrame>
+      <ReturnFrame>7</ReturnFrame>
       <Durations>
         <Duration>3</Duration>
         <Duration>4</Duration>

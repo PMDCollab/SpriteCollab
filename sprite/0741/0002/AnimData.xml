@@ -67,7 +67,7 @@
       <Index>3</Index>
       <FrameWidth>40</FrameWidth>
       <FrameHeight>48</FrameHeight>
-      <HitFrame>0</HitFrame>
+      <HitFrame>8</HitFrame>
       <ReturnFrame>10</ReturnFrame>
       <Durations>
         <Duration>2</Duration>

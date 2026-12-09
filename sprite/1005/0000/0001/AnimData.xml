@@ -23,7 +23,7 @@
       <FrameHeight>104</FrameHeight>
       <RushFrame>2</RushFrame>
       <HitFrame>3</HitFrame>
-      <ReturnFrame>6</ReturnFrame>
+      <ReturnFrame>8</ReturnFrame>
       <Durations>
         <Duration>4</Duration>
         <Duration>3</Duration>
@@ -49,7 +49,7 @@
       <Index>3</Index>
       <FrameWidth>64</FrameWidth>
       <FrameHeight>96</FrameHeight>
-      <HitFrame>4</HitFrame>
+      <HitFrame>7</HitFrame>
       <ReturnFrame>8</ReturnFrame>
       <Durations>
         <Duration>1</Duration>

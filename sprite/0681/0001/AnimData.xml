@@ -23,8 +23,8 @@
       <Index>1</Index>
       <FrameWidth>96</FrameWidth>
       <FrameHeight>152</FrameHeight>
-      <RushFrame>1</RushFrame>
-      <HitFrame>2</HitFrame>
+      <RushFrame>3</RushFrame>
+      <HitFrame>4</HitFrame>
       <ReturnFrame>7</ReturnFrame>
       <Durations>
         <Duration>2</Duration>

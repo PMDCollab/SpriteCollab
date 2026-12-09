@@ -42,9 +42,9 @@
       <Index>2</Index>
       <FrameWidth>72</FrameWidth>
       <FrameHeight>64</FrameHeight>
-      <RushFrame>8</RushFrame>
+      <RushFrame>5</RushFrame>
       <HitFrame>10</HitFrame>
-      <ReturnFrame>13</ReturnFrame>
+      <ReturnFrame>11</ReturnFrame>
       <Durations>
         <Duration>2</Duration>
         <Duration>2</Duration>

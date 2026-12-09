@@ -20,7 +20,7 @@
       <FrameWidth>72</FrameWidth>
       <FrameHeight>72</FrameHeight>
       <RushFrame>2</RushFrame>
-      <HitFrame>3</HitFrame>
+      <HitFrame>6</HitFrame>
       <ReturnFrame>8</ReturnFrame>
       <Durations>
         <Duration>2</Duration>
