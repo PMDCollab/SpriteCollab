@@ -105009,7 +105009,9 @@
         },
         "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1580026469701124208/sprite-0254-0001.zip?ex=6b19f9d1&is=6b18a851&hm=8e621bd25e05f3d189ead8b70623f3cf26025889e552177447932978e2e1b26e&",
         "sprite_modified": "2023-12-05 01:40:12.081460",
-        "sprite_pending": {},
+        "sprite_pending": {
+          "1580069129334034432": 764610870357131265
+        },
         "sprite_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1571913618834985142/sprite_recolor-0254-0001-0001.png?ex=6afc7623&is=6afb24a3&hm=63eb71b0bc4079195609cdd9abffc567407fcae4a928cb107b6ce1811e4c732f&",
         "sprite_required": true,
         "sprite_talk": {
