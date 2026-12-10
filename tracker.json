@@ -4054,25 +4054,36 @@
         "modreward": false,
         "name": "Mega_X",
         "portrait_bounty": {},
-        "portrait_complete": 1,
+        "portrait_complete": 2,
         "portrait_credit": {
           "primary": "<@!237286997645983744>",
           "secondary": [
-            "<@!229131140903075840>"
+            "<@!229131140903075840>",
+            "<@!605175889793253377>"
           ],
-          "total": 2
+          "total": 3
         },
         "portrait_files": {
           "Normal": false,
           "Surprised": false,
           "Pain": false,
-          "Happy": false
+          "Happy": false,
+          "Sigh": false,
+          "Joyous": false,
+          "Sad": false,
+          "Shouting": false,
+          "Determined": false,
+          "Crying": false,
+          "Teary-Eyed": false,
+          "Dizzy": false,
+          "Inspired": false,
+          "Angry": false,
+          "Worried": false,
+          "Stunned": false
         },
-        "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1579299205636292778/portrait-0006-0001.png?ex=6b175480&is=6b160300&hm=24e7c2904f2813b52c43638cc72f744f2f7fb1e531956ddf6c0fd491bfa57aad&",
-        "portrait_modified": "2025-09-04 00:37:54.231249",
-        "portrait_pending": {
-          "1579299213064536127": 764610870357131265
-        },
+        "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1580399230818848869/portrait-0006-0001.png?ex=6b1b54fb&is=6b1a037b&hm=740fe9490b997ac4ee1f53a59cdd72969ea0fa06081efe88f4bbf3ded46bc2a1&",
+        "portrait_modified": "2026-12-10 01:42:18.378793",
+        "portrait_pending": {},
         "portrait_recolor_link": "",
         "portrait_required": true,
         "portrait_talk": {
