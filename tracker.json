@@ -313483,21 +313483,36 @@
             "modreward": false,
             "name": "Shiny",
             "portrait_bounty": {},
-            "portrait_complete": 0,
+            "portrait_complete": 2,
             "portrait_credit": {
               "primary": "<@!350050109741858829>",
-              "secondary": [],
-              "total": 1
+              "secondary": [
+                "<@!605175889793253377>"
+              ],
+              "total": 2
             },
             "portrait_files": {
-              "Normal": false
+              "Normal": false,
+              "Sigh": false,
+              "Joyous": false,
+              "Sad": false,
+              "Shouting": false,
+              "Determined": false,
+              "Pain": false,
+              "Crying": false,
+              "Teary-Eyed": false,
+              "Dizzy": false,
+              "Inspired": false,
+              "Surprised": false,
+              "Angry": false,
+              "Worried": false,
+              "Stunned": false,
+              "Happy": false
             },
-            "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1578969182769512529/portrait-0936-0000-0001.png?ex=6b162125&is=6b14cfa5&hm=e6aa6d3062c7993497fff906810ca8e0d72baab8978ef2366d9528cd4f3bec8d&",
-            "portrait_modified": "2025-11-23 01:25:36.421876",
-            "portrait_pending": {
-              "1578969190902137034": 764610870357131265
-            },
-            "portrait_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1575118268648128557/portrait_recolor-0936-0000-0001.png?ex=6b081eb3&is=6b06cd33&hm=53d1bdace784146c1573c1a83fdfe340bad9679204e82bddb5bb40de990d2851&",
+            "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1580399288381472809/portrait-0936-0000-0001.png?ex=6b1b5508&is=6b1a0388&hm=f9cc7396f93e5dbe85df95ba5ea740602e296eb502ba402917738c5f8496ce82&",
+            "portrait_modified": "2026-12-10 01:42:32.480316",
+            "portrait_pending": {},
+            "portrait_recolor_link": "",
             "portrait_required": true,
             "portrait_talk": {
               "710190644152369162": 1441957312049840321
