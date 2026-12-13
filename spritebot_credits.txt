@@ -3875,7 +3875,7 @@ ShyStarryRain	Discord:<@!576876006636519434>
 		Ogerpon Hearthflame Shiny: Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Appeal,Swing,Double,Rotate,Hop
 		Ogerpon Cornerstone Shiny: Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Appeal,Swing,Double,Rotate,Hop
 
-Gust	Discord:<@!861005464682889266>	Contact:https://twitter.com/Estelaris__
+Estelarists	Discord:<@!861005464682889266>	Contact:https://bsky.app/profile/estelarists.bsky.social
 	Portrait:
 		Venusaur Alternate: Normal
 		Venusaur Alternate Shiny: Normal
