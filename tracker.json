@@ -37857,10 +37857,14 @@
     },
     "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1581473254244360333/sprite-0086.zip?ex=6b1f3d3e&is=6b1debbe&hm=8865e71f740d0ac2ca9649534cfbc6939c308680484ddf5a024ae530b62dc997&",
     "sprite_modified": "2021-03-16 02:58:58.317720",
-    "sprite_pending": {},
+    "sprite_pending": {
+      "1581859873954471967": 764610870357131265
+    },
     "sprite_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1357027381528756247/sprite_recolor-0086-0000-0001.png?ex=67eeb5bc&is=67ed643c&hm=765b3ea5493cd360d1708ccb4db3be4cef610f9a817baa410f68b1a26cfa35f1&",
     "sprite_required": true,
-    "sprite_talk": {}
+    "sprite_talk": {
+      "710190644152369162": 1581859854329315369
+    }
   },
   "0087": {
     "subgroups": {
