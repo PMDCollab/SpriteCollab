@@ -307774,7 +307774,7 @@
               "710190644152369162": 1111108679656284161
             },
             "sprite_bounty": {},
-            "sprite_complete": 1,
+            "sprite_complete": 0,
             "sprite_credit": {
               "primary": "<@!585276060136898591>",
               "secondary": [],
@@ -307958,11 +307958,13 @@
       "710190644152369162": 1110808291333914665
     },
     "sprite_bounty": {},
-    "sprite_complete": 1,
+    "sprite_complete": 2,
     "sprite_credit": {
       "primary": "<@!585276060136898591>",
-      "secondary": [],
-      "total": 1
+      "secondary": [
+        "<@!702275233125630042>"
+      ],
+      "total": 2
     },
     "sprite_files": {
       "Walk": false,
@@ -307977,14 +307979,33 @@
       "Hop": false,
       "Charge": false,
       "Rotate": false,
-      "EventSleep": false
+      "EventSleep": false,
+      "Wake": false,
+      "Eat": false,
+      "Tumble": false,
+      "Pose": false,
+      "Pull": false,
+      "Pain": false,
+      "Float": false,
+      "DeepBreath": false,
+      "Nod": false,
+      "Sit": false,
+      "LookUp": false,
+      "Sink": false,
+      "Trip": false,
+      "Laying": false,
+      "LeapForth": false,
+      "Head": false,
+      "Cringe": false,
+      "LostBalance": false,
+      "TumbleBack": false,
+      "Faint": false,
+      "HitGround": false
     },
-    "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1558912477608153098/sprite-0908.zip?ex=6acd29e1&is=6acbd861&hm=5eb7a6f4ddfacc2b24a63a4acd8129ac9fa11f1833857d93c604871644346e2f&",
-    "sprite_modified": "2026-10-11 18:41:37.597284",
-    "sprite_pending": {
-      "1559011406127435778": 764610870357131265
-    },
-    "sprite_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1580410212198907976/sprite_recolor-0908-0000-0001.png?ex=6b1b5f35&is=6b1a0db5&hm=12f0d0408d863311b8fe498c1e8ea0b8a49cce1dc20a72e89a467f2392eff1dc&",
+    "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1582346018241122487/sprite-0908.zip?ex=6b226a11&is=6b211891&hm=75c998425dd5d591206365a8f2c86c1a853f5b0379563849a7564f550ba4b388&",
+    "sprite_modified": "2026-12-15 10:38:09.032426",
+    "sprite_pending": {},
+    "sprite_recolor_link": "",
     "sprite_required": true,
     "sprite_talk": {
       "710190644152369162": 1192280010879422505
