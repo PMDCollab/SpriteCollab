@@ -308006,7 +308006,9 @@
     },
     "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1582346018241122487/sprite-0908.zip?ex=6b226a11&is=6b211891&hm=75c998425dd5d591206365a8f2c86c1a853f5b0379563849a7564f550ba4b388&",
     "sprite_modified": "2026-12-15 10:38:09.032426",
-    "sprite_pending": {},
+    "sprite_pending": {
+      "1582420332348838079": 764610870357131265
+    },
     "sprite_recolor_link": "",
     "sprite_required": true,
     "sprite_talk": {
