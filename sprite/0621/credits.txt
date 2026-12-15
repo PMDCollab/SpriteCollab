@@ -1,2 +1,3 @@
 2024-01-11 12:21:11.378467	<@!544245909639397378>	CUR	PMDCollab_2	Idle,Walk,Sleep,Hurt,Attack,Charge,Shoot,Strike,Rumble,SpAttack,RearUp,Swing,Double,Rotate,Hop
 2024-01-23 02:02:14.626935	<@!544245909639397378>	CUR	PMDCollab_2	Hurt,RearUp
+2026-12-15 10:15:09.518918	<@!544245909639397378>	CUR	CC_BY-NC_4	EventSleep,Wake,Eat,Tumble,Pose,Pull,Pain,Float,DeepBreath,Nod,Sit,LookUp,Sink,Trip,Laying,LeapForth,Head,Cringe,LostBalance,TumbleBack,HitGround,Faint
