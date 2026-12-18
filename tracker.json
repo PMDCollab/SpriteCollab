@@ -205950,9 +205950,11 @@
       "Normal^": false,
       "Happy": false
     },
-    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1582449509475156080/portrait-0540.png?ex=6b22ca73&is=6b2178f3&hm=c53c6a623c76de078d9fc6539adf3f1ec963d17891ec37a949f85c4049ebebdb&",
+    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1583389681612230796/portrait-0540.png?ex=6b26360e&is=6b24e48e&hm=cc3575680256a9abb20317bccbb67de362eeeee4c906f4804ca017b12f263873&",
     "portrait_modified": "2023-09-24 21:44:00.586154",
-    "portrait_pending": {},
+    "portrait_pending": {
+      "1583389690755817664": 764610870357131265
+    },
     "portrait_recolor_link": "",
     "portrait_required": true,
     "portrait_talk": {
