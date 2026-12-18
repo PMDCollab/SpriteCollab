@@ -2,3 +2,4 @@
 2020-10-29 15:31:07.286069	MUCRUSH	OLD	PMDCollab_1	Normal
 2021-07-08 01:40:47.264452	<@!356635814668664832>	CUR	PMDCollab_1	Happy,Happy^,Normal,Normal^,Sad,Sad^
 2026-12-18 09:05:20.633632	<@!356635814668664832>	CUR	CC_BY-NC_4	Normal,Sad,Joyous,Normal^,Sad^,Joyous^,Happy,Crying,Inspired,Sigh,Happy^,Crying^,Inspired^,Sigh^,Pain,Shouting,Surprised,Stunned,Pain^,Shouting^,Surprised^,Stunned^,Angry,Teary-Eyed,Dizzy,Angry^,Teary-Eyed^,Dizzy^,Worried,Determined,Worried^,Determined^
+2026-12-18 09:06:45.967173	<@!356635814668664832>	CUR	CC_BY-NC_4	Normal^,Joyous^,Happy^,Crying^,Inspired^,Surprised^,Stunned^,Angry^,Teary-Eyed^,Dizzy^,Worried^
