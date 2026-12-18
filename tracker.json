@@ -205771,7 +205771,7 @@
             "name": "Shiny",
             "past_work": [],
             "portrait_bounty": {},
-            "portrait_complete": 1,
+            "portrait_complete": 0,
             "portrait_credit": {
               "primary": "<@!356635814668664832>",
               "secondary": [],
@@ -205936,7 +205936,7 @@
     "portrait_bounty": {
       "2": 543
     },
-    "portrait_complete": 1,
+    "portrait_complete": 2,
     "portrait_credit": {
       "primary": "<@!356635814668664832>",
       "secondary": [],
@@ -205948,13 +205948,37 @@
       "Happy^": false,
       "Sad^": false,
       "Normal^": false,
-      "Happy": false
+      "Happy": false,
+      "Sigh": false,
+      "Joyous": false,
+      "Shouting": false,
+      "Angry^": false,
+      "Shouting^": false,
+      "Sigh^": false,
+      "Determined": false,
+      "Determined^": false,
+      "Inspired^": false,
+      "Crying^": false,
+      "Pain": false,
+      "Teary-Eyed^": false,
+      "Pain^": false,
+      "Crying": false,
+      "Dizzy^": false,
+      "Worried^": false,
+      "Stunned^": false,
+      "Teary-Eyed": false,
+      "Dizzy": false,
+      "Surprised^": false,
+      "Inspired": false,
+      "Surprised": false,
+      "Angry": false,
+      "Joyous^": false,
+      "Worried": false,
+      "Stunned": false
     },
-    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1583389681612230796/portrait-0540.png?ex=6b26360e&is=6b24e48e&hm=cc3575680256a9abb20317bccbb67de362eeeee4c906f4804ca017b12f263873&",
-    "portrait_modified": "2023-09-24 21:44:00.586154",
-    "portrait_pending": {
-      "1583389690755817664": 764610870357131265
-    },
+    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1583409826224934964/portrait-0540.png?ex=6b2648d0&is=6b24f750&hm=50e1be45f87938d413c3893d4172e58dc79745cc94ba2fbda0725d3bac32863f&",
+    "portrait_modified": "2026-12-18 09:05:20.635890",
+    "portrait_pending": {},
     "portrait_recolor_link": "",
     "portrait_required": true,
     "portrait_talk": {
