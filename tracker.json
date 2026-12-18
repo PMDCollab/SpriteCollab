@@ -205785,9 +205785,11 @@
               "Normal^": false,
               "Happy": false
             },
-            "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1292203232764104764/portrait-0540-0000-0001.png?ex=6702e18a&is=6701900a&hm=349796f82ef5671ef543d228739702fe222c0e379dcf13c4cf8219a571c6714d&",
+            "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1583410609398095942/portrait-0540-0000-0001.png?ex=6b26498b&is=6b24f80b&hm=df8ca55e270cfe743471a4515bf9e45301036b6be826d8fa5477a6f7bf672280&",
             "portrait_modified": "2021-11-06 19:11:01.196567",
-            "portrait_pending": {},
+            "portrait_pending": {
+              "1583410617371598850": 764610870357131265
+            },
             "portrait_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1583409958714744912/portrait_recolor-0540-0000-0001.png?ex=6b2648f0&is=6b24f770&hm=2380da945014f5fd274df8ffe492b5c6a4ff7ceb7bbe77c625697f56a42107bb&",
             "portrait_required": true,
             "portrait_talk": {
@@ -205936,7 +205938,7 @@
     "name": "Sewaddle",
     "past_work": [],
     "portrait_bounty": {},
-    "portrait_complete": 0,
+    "portrait_complete": 2,
     "portrait_credit": {
       "primary": "<@!356635814668664832>",
       "secondary": [],
