@@ -1,1 +1,2 @@
 2021-08-07 23:03:10.532317	<@!356635814668664832>	CUR	PMDCollab_1	Normal,Normal^,Happy,Happy^,Sad,Sad^
+2026-12-20 16:39:23.510258	<@!356635814668664832>	CUR	CC_BY-NC_4	Normal,Sad,Joyous,Normal^,Sad^,Happy,Crying,Inspired,Sigh,Happy^,Sigh^,Pain,Shouting,Surprised,Stunned,Pain^,Shouting^,Angry,Teary-Eyed,Dizzy,Worried,Determined,Determined^
