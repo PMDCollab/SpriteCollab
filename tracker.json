@@ -227364,9 +227364,11 @@
       "Determined": false,
       "Teary-Eyed": false
     },
-    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1583570218549117078/portrait-0635.png?ex=6b26de31&is=6b258cb1&hm=aebdbb63d8a6ffa66c82497b8545da8cc960854c11795b809be11319204398e1&",
+    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1584264307221467228/portrait-0635.png?ex=6b29649d&is=6b28131d&hm=14c3dd91f90e07678172746ce7e8d9f4c2ccf311023a41185b4915fbbf2f2bd1&",
     "portrait_modified": "2026-03-11 03:38:48.140498",
-    "portrait_pending": {},
+    "portrait_pending": {
+      "1584264314586533898": 764610870357131265
+    },
     "portrait_recolor_link": "",
     "portrait_required": true,
     "portrait_talk": {
