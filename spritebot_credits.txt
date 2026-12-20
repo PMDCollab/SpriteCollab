@@ -4813,7 +4813,7 @@ Emmuffin	Discord:<@!356635814668664832>	Contact:https://twitter.com/Ernmuffin
 		Swoobat: Normal,Sad,Joyous,Happy,Crying,Inspired,Sigh,Pain,Shouting,Surprised,Stunned,Angry,Teary-Eyed,Dizzy,Worried,Determined
 		Swoobat Shiny: Normal,Sad,Joyous,Happy,Crying,Inspired,Sigh,Pain,Shouting,Surprised,Stunned,Angry,Teary-Eyed,Dizzy,Worried,Determined
 		Sewaddle: Happy,Happy^,Normal,Normal^,Sad,Sad^,Joyous,Joyous^,Crying,Inspired,Sigh,Crying^,Inspired^,Sigh^,Pain,Shouting,Surprised,Stunned,Pain^,Shouting^,Surprised^,Stunned^,Angry,Teary-Eyed,Dizzy,Angry^,Teary-Eyed^,Dizzy^,Worried,Determined,Worried^,Determined^
-		Sewaddle Shiny: Normal,Normal^,Happy,Happy^,Sad,Sad^
+		Sewaddle Shiny: Normal,Normal^,Happy,Happy^,Sad,Sad^,Joyous,Crying,Inspired,Sigh,Sigh^,Pain,Shouting,Surprised,Stunned,Pain^,Shouting^,Angry,Teary-Eyed,Dizzy,Worried,Determined,Determined^
 		Swadloon: Normal
 		Swadloon Shiny: Normal
 		Leavanny Shiny: Normal,Happy,Pain,Angry,Worried,Sad,Crying,Shouting,Teary-Eyed,Determined,Joyous,Inspired,Surprised,Dizzy,Sigh,Stunned
