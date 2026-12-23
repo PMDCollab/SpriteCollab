@@ -11314,10 +11314,14 @@
         },
         "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1585060488255905792/portrait-0025-0004.png?ex=6b2c4a1d&is=6b2af89d&hm=e6090399d68e49c169e4abd73a7bd82cc4ab7ad76d2303caf0be06efc97f968d&",
         "portrait_modified": "2022-10-17 00:00:56.750205",
-        "portrait_pending": {},
+        "portrait_pending": {
+          "1585263705967296602": 764610870357131265
+        },
         "portrait_recolor_link": "",
         "portrait_required": true,
-        "portrait_talk": {},
+        "portrait_talk": {
+          "710190644152369162": 1585263701726863453
+        },
         "sprite_bounty": {},
         "sprite_complete": 0,
         "sprite_credit": {
