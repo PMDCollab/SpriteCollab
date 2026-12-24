@@ -242893,9 +242893,11 @@
       "Stunned": false,
       "Happy": false
     },
-    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1503064192402460832/portrait-0676.png?ex=6a01fd1d&is=6a00ab9d&hm=48131131bf2fa89d0f3b60ab6c4fab5cdad5bb8c891d4bcfd3b45cb9133cf935&",
+    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1585733503075483840/portrait-0676.png?ex=6b2ebce8&is=6b2d6b68&hm=0cafc3c3cffeae85788086802c481cb311cbfaf8245db01d3dbe5d83d6a86b14&",
     "portrait_modified": "2024-12-11 21:40:34.325096",
-    "portrait_pending": {},
+    "portrait_pending": {
+      "1585733513108525136": 764610870357131265
+    },
     "portrait_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1434619010485321818/portrait_recolor-0676-0000-0001.png?ex=6908fc92&is=6907ab12&hm=90ca3758c75d6711df24ec2818a9db70de5e6a650833555bdf0d44499fa77f2c&",
     "portrait_required": true,
     "portrait_talk": {
