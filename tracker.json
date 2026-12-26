@@ -167326,7 +167326,9 @@
     },
     "sprite_link": "https://cdn.discordapp.com/attachments/822865440489472020/1586437609582755981/sprite-0428.zip?ex=6b314ca8&is=6b2ffb28&hm=e7cee0172555201b55b031f5f788e981c04c4004a49956d2caf185306c610050&",
     "sprite_modified": "2026-12-26 17:36:40.484002",
-    "sprite_pending": {},
+    "sprite_pending": {
+      "1586483827272843401": 764610870357131265
+    },
     "sprite_recolor_link": "",
     "sprite_required": true,
     "sprite_talk": {
