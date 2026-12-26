@@ -11278,9 +11278,11 @@
             "portrait_link": "",
             "portrait_modified": "2022-11-27 21:11:57.438501",
             "portrait_pending": {},
-            "portrait_recolor_link": "",
+            "portrait_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1586438964976549948/portrait_recolor-0025-0004-0001.png?ex=6b314deb&is=6b2ffc6b&hm=d6daa1a01989305496b2579f9a1f52733e12de0abf153e6f158f7d3b1eb590cf&",
             "portrait_required": true,
-            "portrait_talk": {},
+            "portrait_talk": {
+              "710190644152369162": 1586438953945530442
+            },
             "sprite_bounty": {},
             "sprite_complete": 0,
             "sprite_credit": {
