@@ -1,1 +1,2 @@
 2022-10-11 22:41:04.799913	<@!544245909639397378>	CUR	PMDCollab_1	Normal,Normal^
+2026-12-26 17:41:47.054760	<@!1519393734008115314>	CUR	CC_BY-NC_4	Sad,Joyous,Sad^,Joyous^,Happy,Crying,Happy^,Crying^,Pain,Shouting,Pain^,Shouting^,Angry,Teary-Eyed,Angry^,Teary-Eyed^,Worried,Determined,Worried^,Determined^
