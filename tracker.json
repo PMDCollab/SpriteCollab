@@ -13453,7 +13453,7 @@
         "sprite_modified": "",
         "sprite_pending": {},
         "sprite_recolor_link": "",
-        "sprite_required": false,
+        "sprite_required": true,
         "sprite_talk": {}
       },
       "0005": {
