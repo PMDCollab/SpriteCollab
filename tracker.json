@@ -13284,7 +13284,7 @@
               }
             },
             "canon": true,
-            "modreward": false,
+            "modreward": true,
             "name": "Shiny",
             "past_work": [],
             "portrait_bounty": {},
@@ -13302,35 +13302,19 @@
             "portrait_required": false,
             "portrait_talk": {},
             "sprite_bounty": {},
-            "sprite_complete": 1,
+            "sprite_complete": 0,
             "sprite_credit": {
-              "primary": "<@!204460364023201793>",
+              "primary": "",
               "secondary": [],
-              "total": 1
+              "total": 0
             },
-            "sprite_files": {
-              "Walk": false,
-              "Attack": false,
-              "QuickStrike": false,
-              "Shoot": false,
-              "Shock": false,
-              "Sleep": false,
-              "Hurt": false,
-              "Idle": false,
-              "Swing": false,
-              "Double": false,
-              "Hop": false,
-              "Charge": false,
-              "Rotate": false
-            },
+            "sprite_files": {},
             "sprite_link": "",
-            "sprite_modified": "2021-03-16 02:58:54.990618",
+            "sprite_modified": "",
             "sprite_pending": {},
-            "sprite_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1586878016859144334/sprite_recolor-0026-0004-0001.png?ex=6b32e6d1&is=6b319551&hm=44c3bd0d3ecb0d078a7c64cdfbb7ffb111e83b7cd674fbb81c84cd82799cb97a&",
+            "sprite_recolor_link": "",
             "sprite_required": true,
-            "sprite_talk": {
-              "710190644152369162": 1132098891525922866
-            }
+            "sprite_talk": {}
           },
           "0000": {
             "subgroups": {
@@ -13405,7 +13389,7 @@
           }
         },
         "canon": true,
-        "modreward": false,
+        "modreward": true,
         "name": "Altcolor",
         "past_work": [],
         "portrait_bounty": {},
@@ -13442,19 +13426,35 @@
           "710190644152369162": 1132093597391528036
         },
         "sprite_bounty": {},
-        "sprite_complete": 0,
+        "sprite_complete": 1,
         "sprite_credit": {
-          "primary": "",
+          "primary": "<@!204460364023201793>",
           "secondary": [],
-          "total": 0
+          "total": 1
         },
-        "sprite_files": {},
+        "sprite_files": {
+          "Walk": false,
+          "Attack": false,
+          "QuickStrike": false,
+          "Shoot": false,
+          "Shock": false,
+          "Sleep": false,
+          "Hurt": false,
+          "Idle": false,
+          "Swing": false,
+          "Double": false,
+          "Hop": false,
+          "Charge": false,
+          "Rotate": false
+        },
         "sprite_link": "",
-        "sprite_modified": "",
+        "sprite_modified": "2021-03-16 02:58:54.990618",
         "sprite_pending": {},
         "sprite_recolor_link": "",
         "sprite_required": true,
-        "sprite_talk": {}
+        "sprite_talk": {
+          "710190644152369162": 1132098891525922866
+        }
       },
       "0005": {
         "subgroups": {
