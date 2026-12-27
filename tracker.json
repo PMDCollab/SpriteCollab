@@ -13449,8 +13449,10 @@
         },
         "sprite_link": "",
         "sprite_modified": "2021-03-16 02:58:54.990618",
-        "sprite_pending": {},
-        "sprite_recolor_link": "",
+        "sprite_pending": {
+          "1586885567524905112": 764610870357131265
+        },
+        "sprite_recolor_link": "https://cdn.discordapp.com/attachments/822865440489472020/1586885561027924148/sprite_recolor-0026-0004-0001.png?ex=6b32edd8&is=6b319c58&hm=d8f5ff10b39d3a602136b2ef9b384315d37af1d1f1b8e6406240cf90bbf4cd9d&",
         "sprite_required": true,
         "sprite_talk": {
           "710190644152369162": 1132098891525922866
