@@ -227223,7 +227223,7 @@
             "name": "Shiny",
             "past_work": [],
             "portrait_bounty": {},
-            "portrait_complete": 1,
+            "portrait_complete": 0,
             "portrait_credit": {
               "primary": "<@!593113130213572610>",
               "secondary": [
@@ -227405,22 +227405,22 @@
     "portrait_credit": {
       "primary": "<@!544245909639397378>",
       "secondary": [
-        "<@!1377429093997477928>"
+        "<@!1377429093997477928>",
+        "<@!791346697719513118>"
       ],
-      "total": 2
+      "total": 3
     },
     "portrait_files": {
       "Normal": false,
       "Happy": false,
       "Sad": false,
       "Determined": false,
-      "Teary-Eyed": false
+      "Teary-Eyed": false,
+      "Surprised": false
     },
-    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1586842963621716251/portrait-0635.png?ex=6b32c62c&is=6b3174ac&hm=fb9d1802176642ee1e43f346188e3f6550fe577ff0eb42a1727f98d2811eaffb&",
-    "portrait_modified": "2026-03-11 03:38:48.140498",
-    "portrait_pending": {
-      "1586842970504568832": 764610870357131265
-    },
+    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1586858642953470083/portrait-0635.png?ex=6b32d4c6&is=6b318346&hm=1643ad492212d529b44f726e1fa29bf800d98e627363652723e6a7e3ca59d79f&",
+    "portrait_modified": "2026-12-27 21:29:42.662986",
+    "portrait_pending": {},
     "portrait_recolor_link": "",
     "portrait_required": true,
     "portrait_talk": {
