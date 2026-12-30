@@ -227426,9 +227426,11 @@
       "Teary-Eyed": false,
       "Surprised": false
     },
-    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1586858642953470083/portrait-0635.png?ex=6b32d4c6&is=6b318346&hm=1643ad492212d529b44f726e1fa29bf800d98e627363652723e6a7e3ca59d79f&",
+    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1587951183572635890/portrait-0635.png?ex=6b36ce48&is=6b357cc8&hm=ee3ae6b88ff21775118e81d55a6f357148ddcb54cf23dd4e92ae86aa0454854e&",
     "portrait_modified": "2026-12-27 21:29:42.662986",
-    "portrait_pending": {},
+    "portrait_pending": {
+      "1587951937276485723": 764610870357131265
+    },
     "portrait_recolor_link": "",
     "portrait_required": true,
     "portrait_talk": {
