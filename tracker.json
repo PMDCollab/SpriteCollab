@@ -227424,13 +227424,13 @@
       "Sad": false,
       "Determined": false,
       "Teary-Eyed": false,
-      "Surprised": false
+      "Surprised": false,
+      "Joyous": false,
+      "Crying": false
     },
-    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1587951183572635890/portrait-0635.png?ex=6b36ce48&is=6b357cc8&hm=ee3ae6b88ff21775118e81d55a6f357148ddcb54cf23dd4e92ae86aa0454854e&",
-    "portrait_modified": "2026-12-27 21:29:42.662986",
-    "portrait_pending": {
-      "1587951937276485723": 764610870357131265
-    },
+    "portrait_link": "https://cdn.discordapp.com/attachments/822865440489472020/1588308711154253955/portrait-0635.png?ex=6b381b42&is=6b36c9c2&hm=5a26784ffce70ec417928e00ca9954c6287dc40e52c1dcefef3f962555dc3d83&",
+    "portrait_modified": "2026-12-31 21:31:45.876867",
+    "portrait_pending": {},
     "portrait_recolor_link": "",
     "portrait_required": true,
     "portrait_talk": {
