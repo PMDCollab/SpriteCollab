@@ -8656,7 +8656,7 @@ NeonCityRain	Discord:<@!331183966508023808>	Contact:https://neoncityrain.tumblr.
 	Portrait:
 		Kingler Altcolor: Sad,Joyous,Sad^,Joyous^,Happy,Crying,Inspired,Sigh,Happy^,Crying^,Inspired^,Sigh^,Pain,Shouting,Surprised,Stunned,Pain^,Shouting^,Surprised^,Stunned^,Angry,Teary-Eyed,Dizzy,Angry^,Teary-Eyed^,Dizzy^,Worried,Determined,Worried^,Determined^
 		Honchkrow Altcolor: Joyous
-		Furfrou: Normal,Special3
+		Furfrou: Normal,Special3,Sad,Pain,Dizzy,Determined
 		Sylveon: Special2,Special2^
 		Sylveon Shiny: Special1,Special1^,Special2,Special2^
 		Silicobra: Normal,Sad,Happy,Teary-Eyed
