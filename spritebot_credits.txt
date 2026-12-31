@@ -8710,7 +8710,7 @@ JustAGunk	Discord:<@!1377429093997477928>	Contact:<@1377429093997477928>
 		Seismitoad: Sad,Joyous,Happy,Crying,Inspired,Sigh,Pain,Shouting,Surprised,Stunned,Angry,Teary-Eyed,Dizzy,Worried,Determined
 		Seismitoad Shiny: Normal,Sad,Joyous,Happy,Crying,Inspired,Sigh,Pain,Shouting,Surprised,Stunned,Angry,Teary-Eyed,Dizzy,Worried,Determined
 		Litwick Alternate Shiny: Normal,Normal^
-		Hydreigon: Sad,Teary-Eyed,Determined
+		Hydreigon: Sad,Teary-Eyed,Determined,Joyous,Crying
 		Hydreigon Shiny: Sad,Teary-Eyed,Determined
 		Quilladin: Happy,Inspired,Pain
 		Chesnaught Mega Shiny: Normal
